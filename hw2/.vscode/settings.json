@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "select.h": "c",
+        "tuple": "c"
+    }
+}
